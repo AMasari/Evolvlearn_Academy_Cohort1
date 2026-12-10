@@ -1,0 +1,6 @@
+# Data
+
+Datasets used in this course are stored here.
+
+Large CSV files are excluded from Git tracking (see .gitignore).
+Download datasets from the course materials folder.
